@@ -67,7 +67,7 @@ Microeconomic Theory I, ECON 11 UCLA (Head TA)
 [**Firm Shocks, Workers Earnings and the Extensive Margin**](https://www.bcentral.cl/en/content/-/details/documento-de-trabajo-n-1010)  
 Central Bank of Chile WP 1010, March 2024. with A. Castillo, A.S. León, and M. Tapia  
 
-[**Front-of-Package Warning Label Effects on Manufacturing Labor Outcomes in Chile**](https://www.sciencedirect.com/science/article/pii/S0306919220302220)  
+[**The effects of the Chilean food policy package on aggregate employment and real wages**](https://www.sciencedirect.com/science/article/pii/S0306919220302220)  
 *Food Policy*, 2021, vol. 100, p. 102016. with G. Paraje, A. Colchero, J.M. Wlasiuk, and B.M. Popkin  
 
 [**Misallocation or Misspecification? The Effect of Average Distortions on TFP Gains Estimations**](https://www.bcentral.cl/documents/33528/133326/dtbc835.pdf/e7b4b638-ea7d-fe32-e360-4f79ece2edf4?t=1655149225333)  
