@@ -33,7 +33,7 @@ Email: amartner@bcentral.cl
 with [Luca Lorenzini](https://sites.google.com/view/lucalorenzini/)  | November 2026
 
 **[Misallocation, Dollars, and Aggregate Productivity](https://amartner.github.io/dollars_miss_live.pdf)**  
-with [Yasutaka Koike](https://yasutakakoike.com/) | November 2026 
+with [Yasutaka Koike](https://yasutakakoike.com/) | November 2026, Submitted
 
 **[Markup Distribution and Inflation Dynamics](https://amartner.github.io/mu_dist_live.pdf)**  
 with [Mario Giarda](https://www.mariogiarda.com/) | September 2026, Submitted
